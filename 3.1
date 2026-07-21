@@ -1,0 +1,17 @@
+public void remove() {
+
+    if (head == null) {
+        return;
+    }
+
+    // มีข้อมูลเพียง 1 ตัว
+    if (head == tail) {
+        head = null;
+        tail = null;
+    } else {
+        tail = tail.prev;
+        tail.next = null;
+    }
+
+    size--;
+}
