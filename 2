@@ -1,0 +1,25 @@
+public class TodoList {
+
+    public static void main(String[] args) {
+
+        DoublyLinkedList todoList = new DoublyLinkedList();
+
+        // รายการเริ่มต้น
+        todoList.add("Finish Homework");
+        todoList.add("Laundry");
+        todoList.add("Group Meeting");
+        System.out.println("To-Do List = " + todoList);
+
+        // (2.1) เพิ่ม Submit Report เป็นลำดับแรก
+        todoList.insert(0, "Submit Report");
+        System.out.println("To-Do List = " + todoList);
+
+        // (2.2) เพิ่ม Buy Food หลัง Finish Homework
+        todoList.insert(2, "Buy Food");
+        System.out.println("To-Do List = " + todoList);
+
+        // (2.3) เพิ่ม Go to Gym เป็นรายการสุดท้าย
+        todoList.add("Go to Gym");
+        System.out.println("To-Do List = " + todoList);
+    }
+}
