@@ -1,0 +1,27 @@
+public class BrowserHistory {
+
+    public static void main(String[] args) {
+
+        DoublyLinkedList history = new DoublyLinkedList();
+
+        // เปิดเว็บไซต์
+        history.add("google.com");
+        history.add("youtube.com");
+        history.add("github.com");
+        history.add("chat.openai.com");
+
+        System.out.println("Browser History : " + history);
+
+        // ปิดเว็บไซต์ล่าสุด
+        history.remove();
+        System.out.println("After Closing Last Tab : " + history);
+
+        // เพิ่มเว็บไซต์ใหม่
+        history.insert(1, "facebook.com");
+        System.out.println("After Visit Facebook : " + history);
+
+        // แสดงประวัติแบบย้อนกลับ
+        System.out.print("Backward History : ");
+        history.backwardTraversal();
+    }
+}
