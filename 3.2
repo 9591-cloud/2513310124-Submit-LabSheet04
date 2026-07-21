@@ -1,0 +1,36 @@
+public void remove(int position) {
+
+    if (head == null) {
+        return;
+    }
+
+    // ลบตำแหน่งแรก
+    if (position == 0) {
+
+        if (head == tail) {
+            head = null;
+            tail = null;
+        } else {
+            head = head.next;
+            head.prev = null;
+        }
+
+        size--;
+        return;
+    }
+
+    // ลบตำแหน่งที่ระบุ
+    if (position > 0 && position < size - 1) {
+
+        Node current = head;
+
+        for (int i = 0; i < position; i++) {
+            current = current.next;
+        }
+
+        current.prev.next = current.next;
+        current.next.prev = current.prev;
+
+        size--;
+    }
+}
